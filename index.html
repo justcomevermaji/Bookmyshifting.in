@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bookmy Shifting - Packers & Movers</title>
+  <style>
+    :root{
+      --primary:#0d6efd;
+      --secondary:#16a34a;
+      --bg:#f8fafc;
+      --text:#111827;
+      --card:#ffffff;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+    body{margin:0;background:var(--bg);color:var(--text);}
+    header{background:linear-gradient(90deg,var(--primary),var(--secondary));
+      color:#fff;padding:40px 16px;text-align:center;}
+    header h1{margin:0;font-size:32px;}
+    header p{margin:10px 0 0;font-size:18px;}
+    .container{max-width:1000px;margin:20px auto;padding:0 16px;}
+    .card{background:var(--card);border-radius:14px;padding:22px;
+      box-shadow:0 6px 18px rgba(15,23,42,0.08);margin-bottom:18px;}
+    h2{margin-top:0;color:var(--primary);}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;}
+    .btn{display:inline-block;padding:12px 18px;border-radius:10px;
+      text-decoration:none;background:var(--primary);color:#fff;
+      font-weight:600;transition:.3s;}
+    .btn:hover{background:var(--secondary);}
+    footer{text-align:center;color:#475569;padding:20px 10px;font-size:14px;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🚚 Bookmy Shifting</h1>
+    <p>Trusted Packers and Movers Service</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>About Us</h2>
+      <p>
+        <strong>Bookmy Shifting</strong> provides safe and fast shifting solutions for your home or office.
+        Our professional team ensures proper packing, loading, and safe transportation of your valuable goods.
+      </p>
+      <a class="btn" href="#contact">Get Free Quote</a>
+    </section>
+
+    <section class="card grid">
+      <div>
+        <h3>✔️ Home Shifting</h3>
+        <p>Complete household packing & relocation with utmost care.</p>
+      </div>
+      <div>
+        <h3>✔️ Office Relocation</h3>
+        <p>Secure shifting of office furniture and equipment without damage.</p>
+      </div>
+      <div>
+        <h3>✔️ Vehicle Transport</h3>
+        <p>Safe shifting of Cars & Bikes with custom carriers.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact Us</h2>
+      <p><strong>📞 Phone:</strong> 9711666604 / 9956329294</p>
+      <p><strong>✉️ Email:</strong> justcomevermaji@gmail.com</p>
+      <a class="btn" href="tel:9711666604">Call Now</a>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="yr"></span> Bookmy Shifting • Packers & Movers
+    <script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+  </footer>
+</body>
+</html>
